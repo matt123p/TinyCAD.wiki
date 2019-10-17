@@ -1,5 +1,3 @@
-# FAQ - Frequently Asked Questions
-
 ### 1. I have created my drawing and tried to create a Net List, but I did not know about Package Attributes. The manual does not explain how to add these attributes to the symbols on the drawing I have made. It says click ADD, but in what? The package attributes would be different for each component you place on the drawing but I can't see how you add these attributes.
 **A.** After the symbol is placed on the schematic select it and a 'xxx Tool Options' window opens.
 In this there is a list of the current parameters and their values. If a 'Package' parameter is not present click the 'Add' button at the bottom. This will put a line in which reads 'Other Yes ...' .
