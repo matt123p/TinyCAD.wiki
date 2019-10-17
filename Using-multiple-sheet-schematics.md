@@ -1,5 +1,3 @@
-# Using multiple sheet schematics
-
 There are two ways that you can spread a complex schematic over more than one sheet in TinyCAD:
 
 1. You may use multiple sheets (much like Excel sheets)
