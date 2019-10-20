@@ -26,5 +26,6 @@ TinyCAD is a program for drawing circuit diagrams commonly known as schematic dr
 
 ## Developers
 
+* **[[Tools required to build]]**
 * **[[How to build TinyCAD]]**
 
