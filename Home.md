@@ -23,3 +23,8 @@ TinyCAD is a program for drawing circuit diagrams commonly known as schematic dr
 
 * **[[Using SPICE with TinyCAD]]**
 * **[[Using VHDL with TinyCAD]]**
+
+## Developers
+
+* **[[How to build TinyCAD]]**
+
