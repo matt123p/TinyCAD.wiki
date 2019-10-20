@@ -1,6 +1,8 @@
 ## Making the Design
 
-In order to make the schematic you should use the symbols in the VHDL library. Just use then as any TinyCad symbols. For inputs and outputs of the schematic you use the library symbols, giving the symbol the name of the input or output. The wires connect to input and outputs are automatically named. You can connect two wires by given them the same name.
+In order to make the schematic you should use the symbols in the VHDL library. You can also find these symbol on [tinycad.net](https://www.tinycad.net/Search?key=%23vhdl).
+
+Just use them as any TinyCad symbols. For inputs and outputs of the schematic you use the library symbols, giving the symbol the name of the input or output. The wires connect to input and outputs are automatically named. You can connect two wires by given them the same name.
 
 ## VHDL-Schematic Pairing
 
