@@ -1,13 +1,18 @@
 # Microsoft Visual Studio
 
-As TinyCAD is an open-source project, you may use the Free Community Addition of Visual Studio, which you can download
-directly from [Microsoft Visual Studio](https://visualstudio.microsoft.com) web site.  Do not download Visual Studio Code
+As TinyCAD is an open-source project, you may use the Free Community Edition of Visual Studio, which you can download
+directly from the [Microsoft Visual Studio](https://visualstudio.microsoft.com) web site.  Do not download Visual Studio Code
 as this is insufficient to build TinyCAD.
 
-# Microsoft’s HTML Help Workshop.  
+You will need at least Visual Studio 2019 to build TinyCAD.
 
-This package has tools used to compile the TinyCAD Help files.  It can be downloaded from 
-[Microsoft's Download Center](http://www.microsoft.com/downloads/details.aspx?familyid=00535334-C8A6-452F-9AA0-D597D16580CC&displaylang=en).  If you have trouble finding it at this URL, try searching for “Microsoft HTML Help Workshop”.  This is an old program that has not been updated since 2003.
+
+# Node.js and Limedocs Wiki Converter
+
+[Limedocs Wiki Converter](https://github.com/limedocs/limedocs-wiki-converter) is a tool that converts the TinyCAD Wiki pages in to a single HTML file to be distributed with the executable.  This program is written in Javascript and requires
+[Node.js](https://nodejs.org) for it to run.
+
+You do not need to install this unless you are re-creating the documentation html file.
 
 # Nullsoft Scriptable Install System (NSIS)
 
