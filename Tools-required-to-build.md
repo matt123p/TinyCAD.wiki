@@ -18,5 +18,7 @@ You do not need to install this unless you are re-creating the documentation htm
 
 Use version 2.40 or higher.  Older versions may not support the feature set that TinyCAD is using.  This very professional installer is Open Source and freely available from [Sourceforge](http://nsis.sourceforge.net).
 
+You do not need to install this unless you are going to create a new installer.
+
 
 
