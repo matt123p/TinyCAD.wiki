@@ -1,6 +1,6 @@
 Once your design is drawn it can be printed to any Windows-supported printer.
 
-[[images/image14.png]]
+![Image](images/image14.png)
 
 The printing options available are outlined in the Print option in the File Menu, detailed in the Menu Reference guide.
 
