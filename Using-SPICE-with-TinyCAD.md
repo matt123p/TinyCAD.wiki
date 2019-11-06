@@ -1,3 +1,5 @@
+# Using SPICE with TinyCAD
+
 TinyCAD now has built-in SPICE file generation system. Currently there are *no* libraries supplied with TinyCAD for use with SPICE.  However, you will find SPICE symbols on [tinycad.net](https://www.tinycad.net/Search?key=%23spice)
 
 You must understand the SPICE file format in order to understand how to use TinyCAD with SPICE. There are many good explanations of SPICE on the web, and if you are interested in electrical simulation I suggest you start with one of the many free SPICE engines, and hand-craft a few SPICE files before trying to create your own SPICE libraries in TinyCAD.

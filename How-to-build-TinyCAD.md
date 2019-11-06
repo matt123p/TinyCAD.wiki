@@ -1,3 +1,5 @@
+# How to Build TinyCAD
+
 There are a number of steps required to build TinyCAD.  Before attempting to build, please read [[Tools required to build]].
 
 ## Prepare the Source

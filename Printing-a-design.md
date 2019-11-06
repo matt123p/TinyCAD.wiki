@@ -1,3 +1,5 @@
+# Printing a design
+
 Once your design is drawn it can be printed to any Windows-supported printer.
 
 ![Image](images/image14.png)

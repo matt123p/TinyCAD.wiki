@@ -1,0 +1,17 @@
+.navbar-default {
+    background-color: #333;
+}
+
+.navbar-default .navbar-brand {
+	color: white;
+}
+
+h2 {
+	background: none;
+	text-shadow: none;
+}
+
+h3 {
+	background: none;
+	text-shadow: none;
+}
