@@ -1,12 +1,44 @@
 # How to Build TinyCAD
 
-There are a number of steps required to build TinyCAD.  Before attempting to build, please read [[Tools required to build]].
+There are a number of steps required to build TinyCAD.  It should be a fairly streamlined process, you will require at least [Visual Studio 2019](https://visualstudio.microsoft.com), which is a free download from Microsoft.
 
-## Prepare the Source
+Please read [[Tools required to build]] for more information on what tools are required.
+
+## Get the source code
+
+The latest version of the TinyCAD source code is available on [Github](https://github.com/matt123p/TinyCAD).  If you are going to make changes to the TinyCAD source that might be of benefit to other users then I strongly urge you to fork the Github repository and submit a [Pull Request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request) when you are ready.
+
+If you have code changes, but are having problems generating the Pull Request then please contact me at admin@tinycad.net
+
+
+## Building Source
+
+To build the source code you need only open the TinyCAD.sln file in Visual Studio 2019 and build.  The default install options of Visual Studio do not include all of the required components for building TinyCAD.  Make sure you have installed C++ for Desktop development and the MFC libraries.  If you have not then run the Visual Studio Installer and install them.
+
+Please note that TinyCAD is not 64 bit safe at this time and that TinyCAD is still optionally using Microsoft’s DAO to hold the symbol library databases and DAO does not and never will support 64 bit platforms, according to Microsoft.  Only the SQLite3 symbol libraries should be used if you attempt to build a 64-bit version.  This developer is not presently aware of any 64 bit issues other than the DAO component.
+
+
+## Building the help file
+
+Before you can build the help file make sure you have installed [Node.js](https://nodejs.org) and [Limedocs Wiki Converter](https://github.com/limedocs/limedocs-wiki-converter).
+
+You will also need to clone a copy of the [Github wiki](https://github.com/matt123p/TinyCAD/wiki) pages - these are stored in a different repository to the main source code.  You will find a link to the repository at the bottom of the wiki.
+
+Once you have cloned the wiki pages, open a command prompt and "cd" to that directory, then execute the following command to generate the documentation html:
+
+`lwc --title TinyCAD --css lwc.css .`
+
+Note, that there is a period at the end of the command.
+
+This will produce a file called "documentation.html" that is a single file containing all of the documentation.  If you have any problems then check your Node.js installation and make sure the lwc command is on your PATH.
+
+## Preparing a new installer
+
+The installer is generated using the [Nullsoft Scriptable Install System (NSIS)](http://nsis.sourceforge.net).  The file that controls this is inside the "installer" folder.
 
 ### Change the version string
 
-From within Visual Studio 2015, edit the version string information in the following files: 
+From within Visual Studio edit the version string information in the following files: 
 
 ### TinyCAD.nsi & TinyCAD_Debug.nsi. 
 
@@ -33,29 +65,6 @@ Review the Version\VS_VERSION_INFO resource and update as appropriate.  Note tha
 ### Licence.rtf (installer directory)
 Review the copyright dates in licence.rtf and update (in two places – one near the top of the file and one near the bottom of the file) if needed.
 
-### TinyCAD.chm
-This is a compiled Windows Help file in HTML format.  It is compiled with the Microsoft “HTML Help Workshop” which may be downloaded for free from the Microsoft web site.  This same tool or the Visual Studio editor (or any other HTML editor) may be used for editing the HTML source files that make up the TinyCAD help system.  After rebuilding the chm file, view the results and verify that the linked paths to all of the pictures were found and that the pictures are visible.  These path strings are absolute paths and very easily broken.
-
-Review the version string, copyright notices, credits section and update as appropriate.  This is contained in index.html.
-
-If required, you can commit any changes that you made to your own fork version control system if you are using one.  If
-you have made changes that you think will be of benefit to the community in general then don't forget to submit a Pull
-Request.
-
-1. Select the proper type of build that you want (either “Release” or “Debug” unless you have customized your project) from within Visual Studio.  All official releases are made with the “Release” setting selected, not the “Debug” setting.
-
-2. Use the Visual Studio “Build Clean” command, and then the “Build Solution” command to build your version of TinyCAD.  
-Remember that you cannot use embedded spaces anywhere in the complete pathname to your working copy of TinyCAD or you will get build errors almost immediately due to limitations of one of the ancillary build tools.  
-
-3. Ensure that there are no errors while using the C++ compiler’s warnings level 3.  It should build with 0 warnings.  No warnings at level 4 is desired, but TinyCAD is not yet clean enough for this option.  Warning level 4 mostly affects bugs that creep in when you port the source code to a different brand of compiler or to a different CPU architecture such as from x86 to x64.  
-
-4. Please note that TinyCAD is not 64 bit safe at this time and that TinyCAD is still optionally using Microsoft’s DAO to hold the symbol library databases and DAO does not and never will support 64 bit platforms, according to Microsoft.  Only the SQLite3 symbol libraries should be used if you attempt to build a 64-bit version.  This developer is not presently aware of any 64 bit issues other than the DAO component.
-
-5. Using the Microsoft HTML Help Workshop tool, compile the TinyCAD.hhp file.  This will create a new TinyCAD.chm file which is the compiled help file that TinyCAD will use after it is installed.
-
-6. Run the TinyCAD.nsi NSIS installer script file.  This will create a single output file named “Setup.exe”.  This is the file that you distribute and use to install TinyCAD.  Once this is created, you don’t need anything else to install TinyCAD on your machine.  Alternatively, you can compile the TinyCAD_Debug.nsi file to make an installer from the “debug” version of the executable.  Note that the debug version runs significantly slower than the release version and requires several MB more disk space.
-
-7. If you want to run the Debug version from within the Visual Studio environment (i.e., you don’t want to make an installer), you will need to point TinyCAD to where to find the needed .dll files.  There is probably an easier way to do this, but I have been simply copying all of the .dll files from src\libiconv\*.dll and from src\png\*.dll to the Debug directory.  I do not use the installer when debugging/developing TinyCAD, but I suspect that you must have installed TinyCAD at least once with the installer (any version) for this to work.  Note that each time that you perform a “Clean Solution” step, the DLL files will be deleted from either the Release or Debug directories, depending on which one that you are using.  The DLL files will not be deleted if you only use the “Rebuild Solution” command (almost the same as the “Clean Solution” command followed by the “Build Solution” command.
 
 
 
