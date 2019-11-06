@@ -9,7 +9,7 @@
 * **[Menu reference](../Menu-reference)**
 * **[Toolbar reference](../Toolbar-reference)**
 
-### Simulation and advanced use
+### Advanced use
 
 * **[Using SPICE with TinyCAD](../Using-SPICE-with-TinyCAD)**
 * **[Using VHDL with TinyCAD](../Using-VHDL-with-TinyCAD)**
