@@ -6,7 +6,7 @@ It is unlikely that the symbol libraries provided could possibly cover all the s
 
 Before any symbols can be used from a library, the library must be selected as in use. This is done by using the Libraries option in the Library menu.
 
-[[images/image10.png]]
+[Library Setup](wiki/images/image10.png)
 
 This dialogue displays a list of libraries in use. Before a library can be edited or before a symbol can be extracted from a library it must be listed here. Once the library is listed then you can extract symbols from it using the Get option on the Toolbar.
 
