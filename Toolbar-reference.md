@@ -38,7 +38,7 @@ To draw rectangles, select the tool on the Toolbar. Then go to the position for 
 
 Text is used only to annotate designs, it is ignored by the special tools.  Do not confuse the text tool with the label tool, which produces electrically active net names.
 
-It is often required to have bars over the letters in the text. This can be done by placing the \` character before each letter that needs a bar over it. If a whole word needs to have a bar placed over it then each letter in that word must have a \` before it.
+It is often required to have bars over the letters in the text. This can be done by placing the &#96; character before each letter that needs a bar over it. If a whole word needs to have a bar placed over it then each letter in that word must have a &#96; before it.
 
 Type the text you wish to add in the dialogue box. As you enter text a rectangle will appear next to the mouse, indicating the size and position of the text.
 
@@ -84,7 +84,7 @@ Bus Entries can be repeated.
 
 A Bus Name placed across a Bus to indicate the nature of the Bus. This could be the number of conductors in the bus or the name of the Bus.
 
-It is often required to have bars over the letters in a Bus Name. This can be done by placing the ` character before each letter that needs a bar over it. If a whole word needs to have a bar placed over it then each letter in that word must have a ` before it.
+It is often required to have bars over the letters in a Bus Name. This can be done by placing the &#96; character before each letter that needs a bar over it. If a whole word needs to have a bar placed over it then each letter in that word must have a &#96; before it.
 
 Type the name of the bus in the dialogue box. As you enter text a rectangle will appear next to the mouse, indicating the size and position of the text.
 
@@ -220,7 +220,7 @@ Certain symbols are automatically connected to power without the connection bein
 
 To place power items in to your designs select power from the Toolbar. Then in the dialogue box select the orientation of the power item, it's shape and it's name. Place the power item by clicking with the left mouse button.
 
-A range of shapes is provided, and you may use any name. Bars may be added over letters in names in the same manner bars can be added to text and labels, that is by placing ` before each letter which requires a bar over it.
+A range of shapes is provided, and you may use any name. Bars may be added over letters in names in the same manner bars can be added to text and labels, that is by placing &#96; before each letter which requires a bar over it.
 
 Once you have finished placing power items click with the right mouse button or select a new tool.
 
