@@ -36,6 +36,8 @@ This will produce a file called "documentation.html" that is a single file conta
 
 The installer is generated using the [Nullsoft Scriptable Install System (NSIS)](http://nsis.sourceforge.net).  The file that controls this is inside the "installer" folder.
 
+You will need a copy of the [Visual Studio C++ Redist](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-download).  Use the link to download the latest copy from Microsoft and place it in to the installer folder.
+
 ### Change the version string
 
 From within Visual Studio edit the version string information in the following files: 
