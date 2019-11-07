@@ -4,6 +4,7 @@ TinyCAD
 
 TinyCAD is a program for drawing circuit diagrams commonly known as schematic drawings. It supports standard and custom symbol libraries. It supports PCB layout programs with several netlist formats and can also produce SPICE simulation netlists.
 
+_Updates_ You may wish to contribute to this manual, please go to the [Github wiki](https://github.com/matt123p/TinyCAD/wiki) pages and edit it.
 
 
 ## User's Guide
