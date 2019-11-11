@@ -6,6 +6,11 @@
 	color: white;
 }
 
+.gwc-nav-container > .gwc-nav-inner {
+	bottom: 0px;
+	top: 2rem;
+}
+
 h2 {
 	background: none;
 	text-shadow: none;
