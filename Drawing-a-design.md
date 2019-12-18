@@ -19,6 +19,18 @@ You can move a symbol’s text fields around. First select the symbol for editin
 
 At any one time a certain number of symbol libraries are in use. The libraries to be searched are listed in the libraries option of the Library Menu. Before you can start using symbols at least one symbol library must be listed here. (See the Library Menu, in the menu reference for more help on adding a library to this list).
 
+## To replace a symbol in your design
+
+If you edit a symbol or change which symbol you want to use then you may wish to change all of the similar symbols in your
+design to match.
+
+The function you are looking for is "Replace symbol".
+
+Right click on the symbol you wish to change and select the option "Replace symbol" from the menu.  The dialog will 
+suggest a new symbol, however, you can change the symbol by using the built in search function.
+
+You then have the option to replace all symbols or just this single one.
+
 
 ## To wire up your design
 
