@@ -8,6 +8,13 @@ as this is insufficient to build TinyCAD.
 
 You will need at least Visual Studio 2019 to build TinyCAD.
 
+## Git command line tools
+
+When a build is created then it uses git to determine which branch it is being built from.
+
+If you have installed a git tool then the command line tools will probably have been installed too.  Just make sure the
+"git" command is available in your PATH.  You can check this by typing "git" in a Cmd prompt.
+
 
 ## Node.js and Limedocs Wiki Converter
 
