@@ -21,6 +21,14 @@ To build the source code you need to:
 
 _NOTE_: The default install options of Visual Studio do not include all of the required components for building TinyCAD.  Make sure you have installed C++ for Desktop development and the MFC libraries.  If you have not then run the Visual Studio Installer and install them.
 
+## Release builds
+
+When you build Release version of TinyCAD then the git branch is determined by the batch file "gitbranch.bat".  You need
+git command line tools installed for this to work.  If you are having problems with it then I suggest you edit
+gitbranch.bat to hard-code the git branch and avoid the problem.
+
+## 64 bit builds
+
 Please note that TinyCAD is not 64 bit safe at this time and that TinyCAD is still optionally using Microsoft’s DAO to hold the symbol library databases and DAO does not and never will support 64 bit platforms, according to Microsoft.  Only the SQLite3 symbol libraries should be used if you attempt to build a 64-bit version.  This developer is not presently aware of any 64 bit issues other than the DAO component.
 
 
