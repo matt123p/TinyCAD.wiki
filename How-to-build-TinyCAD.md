@@ -21,6 +21,9 @@ To build the source code you need to:
 
 _NOTE_: The default install options of Visual Studio do not include all of the required components for building TinyCAD.  Make sure you have installed C++ for Desktop development and the MFC libraries.  If you have not then run the Visual Studio Installer and install them.
 
+**If you still have problems with Nuget packages** see the discussion here:  [TinyCAD forum](https://forum.tinycad.net/index.php?p=/discussion/4024/failed-to-compile-on-visual-studio-2019#latest)
+
+
 ## Release builds
 
 When you build Release version of TinyCAD then the git branch is determined by the batch file "gitbranch.bat".  You need
